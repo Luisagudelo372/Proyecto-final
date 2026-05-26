@@ -1,0 +1,79 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "liar2",
+  "dataset_size": 25058544,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/chengxuphd/liar2@5d88c07853845a99fa44a80410551bf6744de0f2/train.csv": {
+      "num_bytes": 19041186,
+      "checksum": null
+    },
+    "hf://datasets/chengxuphd/liar2@5d88c07853845a99fa44a80410551bf6744de0f2/valid.csv": {
+      "num_bytes": 2376932,
+      "checksum": null
+    },
+    "hf://datasets/chengxuphd/liar2@5d88c07853845a99fa44a80410551bf6744de0f2/test.csv": {
+      "num_bytes": 2384586,
+      "checksum": null
+    }
+  },
+  "download_size": 23802704,
+  "features": {
+    "label": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "input_ids": {
+      "feature": {
+        "dtype": "int32",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "token_type_ids": {
+      "feature": {
+        "dtype": "int8",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "attention_mask": {
+      "feature": {
+        "dtype": "int8",
+        "_type": "Value"
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 48861248,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 20046160,
+      "num_examples": 18369,
+      "dataset_name": "liar2"
+    },
+    "validation": {
+      "name": "validation",
+      "num_bytes": 2502428,
+      "num_examples": 2297,
+      "dataset_name": "liar2"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 2509956,
+      "num_examples": 2296,
+      "dataset_name": "liar2"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
