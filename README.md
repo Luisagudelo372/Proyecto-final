@@ -11,8 +11,6 @@ Sistema de clasificación binaria (Real / Fake) basado en fine-tuning de DistilB
 ```
 ├── fake_news_bert_liar2.ipynb           # Entrenamiento y evaluación del modelo
 ├── agente_verificacion_fakenews.ipynb   # Agente con Wikipedia + Mistral
-├── checkpoints/
-│   └── distilbert_fakenews/             # Checkpoints guardados por el Trainer
 ├── tokenized_liar2/                     # Caché local del dataset tokenizado
 └── README.md
 ```
