@@ -78,8 +78,7 @@ Afirmación
 ---
 
 ## Checkpoints
-
-Los checkpoints quedan en `./checkpoints/distilbert_fakenews/`. El agente los carga automáticamente. Si no se encuentran, carga el modelo base desde HuggingFace como fallback.
+No se pudo subir por limitaciones de github.
 
 ---
 
